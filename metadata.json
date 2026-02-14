@@ -1,0 +1,8 @@
+
+{
+  "name": "PrimeGoa Rentals",
+  "description": "A premium, business-ready car and bike rental platform for Goa, featuring vehicle listings, booking management, and an AI-powered travel assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
